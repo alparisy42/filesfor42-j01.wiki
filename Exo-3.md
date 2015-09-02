@@ -10,7 +10,9 @@ suite a la moullinette de la mort, on doit revoir le code!
 en conparant les deux code on as peut etre quelque chose ?
 
 edit:
+
 *
+
 $>./count_files.sh | cat -e
 
 42$
