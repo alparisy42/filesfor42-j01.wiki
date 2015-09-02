@@ -24,3 +24,7 @@ $>
 alors que j'ai 
 
       2$ (donc commande cut?)
+
+e1r6p19% find . | wc -l | cut -c 8-
+2
+e1r6p19%
