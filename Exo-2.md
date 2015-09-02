@@ -15,3 +15,5 @@ Utilisation recomandé [peut etre!] :
 find . -name "*.sh" -print | sed s/.sh//
 
 find . -name "*.sh" -print | sed s~./~~ | sed  "s/\.sh//"
+
+find . -iname "*.sh" | sed s#./## | sed  "s/\.sh//" | rev | cut -d '/' -f1 | rev
