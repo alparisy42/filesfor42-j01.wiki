@@ -13,3 +13,5 @@ Utilisation recomandé [peut etre!] :
 -type f : pour rechercher uniquement des fichiers (files).
 
 find . -name "*.sh" -print | sed s/.sh//
+
+find . -name "*.sh" -print | sed s~./~~ | sed  "s/\.sh//"
