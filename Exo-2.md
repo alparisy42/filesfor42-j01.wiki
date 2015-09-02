@@ -11,3 +11,5 @@ R: Facile, il suffit d'indiquer le répertoire racine /. Je vous rappelle que so
 Utilisation recomandé [peut etre!] :
 -type d : pour rechercher uniquement des répertoires (directories) ;
 -type f : pour rechercher uniquement des fichiers (files).
+
+find . -name "*.sh" -print | sed s/.sh//
