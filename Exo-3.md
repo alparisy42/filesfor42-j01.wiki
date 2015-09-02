@@ -9,7 +9,7 @@ find . | wc -l
 suite a la moullinette de la mort, on doit revoir le code!
 en conparant les deux code on as peut etre quelque chose ?
 
-edit:
+edit: il veulent une sortie tel que //
 
 *
 
@@ -18,4 +18,9 @@ $>./count_files.sh | cat -e
 42$
 
 $>
+
 *
+
+alors que j'ai 
+
+      2$ (donc commande cut?)
