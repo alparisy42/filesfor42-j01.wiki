@@ -30,3 +30,6 @@ Pour créer la variable d'environnement « EDITOR » et lui assigner la valeur �
 
 EDITOR=nano
 export EDITOR
+
+http://www.commentcamarche.net/systemes/variables-environnement.php3#unix
+
