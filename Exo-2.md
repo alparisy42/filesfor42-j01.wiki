@@ -33,3 +33,4 @@ export EDITOR
 
 http://www.commentcamarche.net/systemes/variables-environnement.php3#unix
 
+id -Gn $USER | tr " " "," | tr -d "\n" *on enleve le retour a la ligne*
