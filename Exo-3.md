@@ -12,6 +12,8 @@ en conparant les deux code on as peut etre quelque chose ?
 edit:
 *
 $>./count_files.sh | cat -e
+
 42$
+
 $>
 *
