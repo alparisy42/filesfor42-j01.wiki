@@ -23,5 +23,10 @@ elle cherche les fichier contenant un " . "	ou 	find /usr -name "ls*" , il nous 
 
 commande Env:
 donne des info d'envirronement, modifier les script shell.
-pour crée une nouvelle variable: export LINE=3 , donc si on tape plustard echo $LINE , cela affichera 3 ou export L=ls -la , ce aui nous donnera un ls
+pour crée une nouvelle variable: export LINE=3 , donc si on tape plustard echo $LINE , cela affichera 3
+Une variable de shell peut être exportée pour devenir une variable d'environnement grâce à la commande export. 
 
+Pour créer la variable d'environnement « EDITOR » et lui assigner la valeur « nano », plusieurs méthodes peuvent être utilisée. Voici celle que nous proposons :
+
+EDITOR=nano
+export EDITOR
