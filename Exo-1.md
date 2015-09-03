@@ -34,3 +34,7 @@ export EDITOR
 http://www.commentcamarche.net/systemes/variables-environnement.php3#unix
 
 id -Gn $USER | tr " " "," | tr -d "\n" *on enleve le retour a la ligne*
+
+MODIFICATION: le bon code est FT_USER 
+
+id -Gn FT_USER | tr " " "," | tr -d "\n" 
